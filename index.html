@@ -1,0 +1,138 @@
+<html>
+<head>
+	<title>Clínica Médica Bienestar y Salud</title>
+	<style><center>
+		body {
+			font-family: Arial, sans-serif;
+		}
+		
+		table {
+			border-collapse: collapse;
+		}
+		
+		th, td {
+			border: 1px solid #ddd;
+			padding: 10px;
+		}
+		
+		th {
+			background-color: #3462CF;
+		}
+		
+		.formulario {
+			width: 50%;
+			margin: 40px auto;
+			padding: 20px;
+			background-color: #7E9DE6;
+			border: 1px solid #ddd;
+			box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+		}
+		
+		.formulario label {
+			display: block;
+			margin-bottom: 10px;
+		}
+		
+		.formulario input, .formulario select {
+			width: 100%;
+			height: 40px;
+			margin-bottom: 20px;
+			padding: 10px;
+			border: 1px solid #ccc;
+		}
+		
+		.formulario button {
+			width: 100%;
+			height: 40px;
+			background-color: #435B94;
+			color: #fff;
+			padding: 10px;
+			border: none;
+			border-radius: 5px;
+			cursor: pointer;
+		}
+		
+		.formulario button:hover {
+			background-color: #3e8e41;
+		}
+	</style>
+</head>
+<body bgcolor = "#0F1F45">
+	<div class="formulario">
+		<center><h1>Clínica Médica Bienestar y Salud</h1>
+		<img src="https://cdn-icons-png.flaticon.com/512/2771/2771402.png"Logo de la clínica" width = 100>
+                <p><h4>"Mejorando la calidad de vida, un paciente a la vez"<br>
+		& <br>
+		"La salud es un derecho, nosotros te ayudamos a ejercerlo"</h4></p>
+		<br>
+		<h2><img src = "https://cdn-icons-png.flaticon.com/512/7061/7061954.png" width = 50>Horario de Atención</h2>
+		<table>
+			<tr>
+				<th>Día</th>
+				<th>Hora de Apertura</th>
+				<th>Hora de Cierre</th>
+			</tr>
+			<tr>
+				<td>Lunes</td>
+				<td>8:00 AM</td>
+				<td>6:00 PM</td>
+			</tr>
+			<tr>
+				<td>Martes</td>
+				<td>8:00 AM</td>
+				<td>6:00 PM</td>
+			</tr>
+			<tr>
+				<td>Miércoles</td>
+				<td>8:00 AM</td>
+				<td>6:00 PM</td>
+			</tr>
+			<tr>
+				<td>Jueves</td>
+				<td>8:00 AM</td>
+				<td>6:00 PM</td>
+			</tr>
+			<tr>
+				<td>Viernes</td>
+				<td>8:00 AM</td>
+				<td>6:00 PM</td>
+			</tr>
+			<tr>
+				<td>Sábado</td>
+				<td>9:00 AM</td>
+				<td>1:00 PM</td>
+			</tr>
+		</table>
+		<br>
+		<h2><img src = "https://cdn-icons-png.flaticon.com/512/3406/3406800.png" width = 50>Teléfonos de Emergencia</h2>
+		<p><img src = "https://cdn-icons-png.flaticon.com/512/2533/2533169.png" width = 30>Emergencias: 555-555</p>
+		<p><img src = "https://cdn-icons-png.flaticon.com/512/2992/2992032.png" width = 30>Urgencias: 555-555</p>
+		<br>
+		<h2><img src = "https://cdn-icons-png.flaticon.com/512/1476/1476897.png" width = 50>Reservación de Cita Médica</h2></center>
+		<form background-color: "#0F3180">
+			<label for="nombre">Nombre:</label>
+			<input type="text" id="nombre" name="nombre" required>
+			
+			<label for="direccion">Dirección:</label>
+			<input type="text" id="direccion" name="direccion" required>
+			
+			<label for="telefono">Teléfono:</label>
+			<input type="tel" id="telefono" name="telefono" required>
+			
+			<label for="correo">Correo electrónico:</label>
+			<input type="email" id="correo" name="correo" required>
+			
+			<label for="tipo-consulta">Tipo de Consulta:</label>
+			<select id="tipo-consulta" name="tipo-consulta">
+				<option value="consulta-rutina">Consulta de rutina</option>
+				<option value="emergencia">Emergencia</option>
+				<option value="examenes-medicos">Exámenes médicos</option>
+				<option value="rayos-x">Rayos X</option>
+				<option value="ultrasonido">Ultrasonido</option>
+			</select>
+			
+			<button type="submit">Enviar</button>
+		</form>
+	</div>
+</body>
+</html>
